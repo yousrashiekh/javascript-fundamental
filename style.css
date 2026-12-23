@@ -1,0 +1,17 @@
+.box{
+    height: 200px;
+    background-color: #21191c;
+}
+.btn{
+    height: 50px;
+    width: 90px;
+    border-radius:40px;
+    margin-left: 75%;
+    margin-top: 7%;
+    background-color: #ffb0ce;
+    
+}
+.btn:hover{
+    color: black;
+    background-color: #fab6d0;
+}
